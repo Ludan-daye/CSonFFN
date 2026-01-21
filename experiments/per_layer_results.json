@@ -1,0 +1,86 @@
+[
+  {
+    "layer": 0,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 38.2790412902832,
+    "ppl_increase_pct": 10.949216067468516,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 1,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 35.37425231933594,
+    "ppl_increase_pct": 2.529881405347899,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 2,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 35.56364440917969,
+    "ppl_increase_pct": 3.078821587475124,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 3,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 35.847206115722656,
+    "ppl_increase_pct": 3.900706044014061,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 4,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 35.85425567626953,
+    "ppl_increase_pct": 3.921138719178642,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 5,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 36.05152893066406,
+    "ppl_increase_pct": 4.4929219245147545,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 6,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 36.15032958984375,
+    "ppl_increase_pct": 4.779288962806229,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 7,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 35.93610382080078,
+    "ppl_increase_pct": 4.158370038621958,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 8,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 36.26690673828125,
+    "ppl_increase_pct": 5.1171799547053585,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 9,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 36.36045455932617,
+    "ppl_increase_pct": 5.388321996405043,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 10,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 36.54164505004883,
+    "ppl_increase_pct": 5.913490397361355,
+    "compression_ratio": 0.1
+  },
+  {
+    "layer": 11,
+    "original_ppl": 34.501407623291016,
+    "cs_ppl": 37.550445556640625,
+    "ppl_increase_pct": 8.837430538026169,
+    "compression_ratio": 0.1
+  }
+]

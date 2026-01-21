@@ -1,0 +1,290 @@
+\n==== Layer 0 ====
+Using device: cuda
+
+Loading original GPT-2: gpt2
+Original model parameters: 124,439,808
+
+Replacing layers: [0]
+
+Loading compressor-decoder checkpoints (1 layers)
+Creating CompressorDecoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Loaded compressor-decoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Decoder architecture: mlp
+Validation MSE: 0.002323
+Replaced layer 0 MLP with CS-MLP
+CS model parameters: 130,106,416
+Parameter change: +4.55%
+
+============================================================
+Evaluating Original GPT-2
+============================================================
+Evaluating on 286177 tokens...
+Original PPL: 34.50
+Original Latency: 31.04 ms
+
+============================================================
+Evaluating CS-GPT-2 (layers [0])
+============================================================
+Evaluating on 286177 tokens...
+CS-GPT2 PPL: 38.28
+PPL Increase: +10.95%
+CS-GPT2 Latency: 31.18 ms
+Speedup: 1.00x
+
+============================================================
+SUMMARY
+============================================================
+Model: gpt2
+Replaced layers: [0]
+Compression ratio: 10.0%
+
+Metric                    Original        CS-GPT2         Change         
+----------------------------------------------------------------------
+Perplexity                34.50           38.28           +10.95%
+Latency (ms)              31.04           31.18           1.00x
+Parameters                124,439,808     130,106,416     +4.55%
+==== End Layer 0 ====
+\n==== Layer 1 ====
+Using device: cuda
+
+Loading original GPT-2: gpt2
+Original model parameters: 124,439,808
+
+Replacing layers: [1]
+
+Loading compressor-decoder checkpoints (1 layers)
+Creating CompressorDecoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Loaded compressor-decoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Decoder architecture: mlp
+Validation MSE: 0.001838
+Replaced layer 1 MLP with CS-MLP
+CS model parameters: 130,106,416
+Parameter change: +4.55%
+
+============================================================
+Evaluating Original GPT-2
+============================================================
+Evaluating on 286177 tokens...
+Original PPL: 34.50
+Original Latency: 30.28 ms
+
+============================================================
+Evaluating CS-GPT-2 (layers [1])
+============================================================
+Evaluating on 286177 tokens...
+CS-GPT2 PPL: 35.37
+PPL Increase: +2.53%
+CS-GPT2 Latency: 31.56 ms
+Speedup: 0.96x
+
+============================================================
+SUMMARY
+============================================================
+Model: gpt2
+Replaced layers: [1]
+Compression ratio: 10.0%
+
+Metric                    Original        CS-GPT2         Change         
+----------------------------------------------------------------------
+Perplexity                34.50           35.37           +2.53%
+Latency (ms)              30.28           31.56           0.96x
+Parameters                124,439,808     130,106,416     +4.55%
+==== End Layer 1 ====
+\n==== Layer 2 ====
+Using device: cuda
+
+Loading original GPT-2: gpt2
+Original model parameters: 124,439,808
+
+Replacing layers: [2]
+
+Loading compressor-decoder checkpoints (1 layers)
+Creating CompressorDecoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Loaded compressor-decoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Decoder architecture: mlp
+Validation MSE: 0.002007
+Replaced layer 2 MLP with CS-MLP
+CS model parameters: 130,106,416
+Parameter change: +4.55%
+
+============================================================
+Evaluating Original GPT-2
+============================================================
+Evaluating on 286177 tokens...
+Original PPL: 34.50
+Original Latency: 31.87 ms
+
+============================================================
+Evaluating CS-GPT-2 (layers [2])
+============================================================
+Evaluating on 286177 tokens...
+CS-GPT2 PPL: 35.56
+PPL Increase: +3.08%
+CS-GPT2 Latency: 31.16 ms
+Speedup: 1.02x
+
+============================================================
+SUMMARY
+============================================================
+Model: gpt2
+Replaced layers: [2]
+Compression ratio: 10.0%
+
+Metric                    Original        CS-GPT2         Change         
+----------------------------------------------------------------------
+Perplexity                34.50           35.56           +3.08%
+Latency (ms)              31.87           31.16           1.02x
+Parameters                124,439,808     130,106,416     +4.55%
+==== End Layer 2 ====
+\n==== Layer 3 ====
+Using device: cuda
+
+Loading original GPT-2: gpt2
+Original model parameters: 124,439,808
+
+Replacing layers: [3]
+
+Loading compressor-decoder checkpoints (1 layers)
+Creating CompressorDecoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Loaded compressor-decoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Decoder architecture: mlp
+Validation MSE: 0.002251
+Replaced layer 3 MLP with CS-MLP
+CS model parameters: 130,106,416
+Parameter change: +4.55%
+
+============================================================
+Evaluating Original GPT-2
+============================================================
+Evaluating on 286177 tokens...
+Original PPL: 34.50
+Original Latency: 41.34 ms
+
+============================================================
+Evaluating CS-GPT-2 (layers [3])
+============================================================
+Evaluating on 286177 tokens...
+CS-GPT2 PPL: 35.85
+PPL Increase: +3.90%
+CS-GPT2 Latency: 42.15 ms
+Speedup: 0.98x
+
+============================================================
+SUMMARY
+============================================================
+Model: gpt2
+Replaced layers: [3]
+Compression ratio: 10.0%
+
+Metric                    Original        CS-GPT2         Change         
+----------------------------------------------------------------------
+Perplexity                34.50           35.85           +3.90%
+Latency (ms)              41.34           42.15           0.98x
+Parameters                124,439,808     130,106,416     +4.55%
+==== End Layer 3 ====
+\n==== Layer 4 ====
+Using device: cuda
+
+Loading original GPT-2: gpt2
+Original model parameters: 124,439,808
+
+Replacing layers: [4]
+
+Loading compressor-decoder checkpoints (1 layers)
+Creating CompressorDecoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Loaded compressor-decoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Decoder architecture: mlp
+Validation MSE: 0.002553
+Replaced layer 4 MLP with CS-MLP
+CS model parameters: 130,106,416
+Parameter change: +4.55%
+
+============================================================
+Evaluating Original GPT-2
+============================================================
+Evaluating on 286177 tokens...
+Original PPL: 34.50
+Original Latency: 41.38 ms
+
+============================================================
+Evaluating CS-GPT-2 (layers [4])
+============================================================
+Evaluating on 286177 tokens...
+CS-GPT2 PPL: 35.85
+PPL Increase: +3.92%
+CS-GPT2 Latency: 41.65 ms
+Speedup: 0.99x
+
+============================================================
+SUMMARY
+============================================================
+Model: gpt2
+Replaced layers: [4]
+Compression ratio: 10.0%
+
+Metric                    Original        CS-GPT2         Change         
+----------------------------------------------------------------------
+Perplexity                34.50           35.85           +3.92%
+Latency (ms)              41.38           41.65           0.99x
+Parameters                124,439,808     130,106,416     +4.55%
+==== End Layer 4 ====
+\n==== Layer 5 ====
+Using device: cuda
+
+Loading original GPT-2: gpt2
+Original model parameters: 124,439,808
+
+Replacing layers: [5]
+
+Loading compressor-decoder checkpoints (1 layers)
+Creating CompressorDecoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Loaded compressor-decoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Decoder architecture: mlp
+Validation MSE: 0.002965
+Replaced layer 5 MLP with CS-MLP
+CS model parameters: 130,106,416
+Parameter change: +4.55%
+
+============================================================
+Evaluating Original GPT-2
+============================================================
+Evaluating on 286177 tokens...
+Original PPL: 34.50
+Original Latency: 41.02 ms
+
+============================================================
+Evaluating CS-GPT-2 (layers [5])
+============================================================
+Evaluating on 286177 tokens...
+pression ratio: 10.0%
+Loaded compressor-decoder: 3072 → 307 → 3072
+Compression ratio: 10.0%
+Decoder architecture: mlp
+Validation MSE: 0.002553
+Replaced layer 4 MLP with CS-MLP
+CS model parameters: 130,106,416
+Parameter change: +4.55%
+
+============================================================
+Evaluating Original GPT-2
+============================================================
+Evaluating on 286177 tokens...
+Original PPL: 34.50
+Original Latency: 32.64 ms
+
+============================================================
+Evaluating CS-GPT-2 (layers [4])
+============================================================
+Evaluating on 286177 tokens...

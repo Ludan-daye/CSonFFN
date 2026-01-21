@@ -1,0 +1,561 @@
+{
+  "original_ppl": 34.501407623291016,
+  "original_speed_ms": 8.521120250225067,
+  "original_params": 124439808,
+  "original_generations": [
+    {
+      "prompt": "The meaning of life is",
+      "generated": "The meaning of life is not to destroy the world. Life is to give you something to live for. It is not to destroy the world. It is to give you something to live for.\n\nThe way you think about it is that if you are going to go"
+    },
+    {
+      "prompt": "In the year 2050, technology will",
+      "generated": "In the year 2050, technology will make it possible to process a large number of data sets, and it is also likely to help us to make better decisions about how we treat data.\n\nThe data that we do collect will be useful in helping us to better understand how people use"
+    },
+    {
+      "prompt": "The best way to learn programming is",
+      "generated": "The best way to learn programming is to practice. Don't expect to learn anything new every day, but learn to be creative, to be creative in every way possible.\n\nYou will not learn to be a developer, but you will learn to be a programmer. I believe that"
+    }
+  ],
+  "per_layer_results": [
+    {
+      "layer": 0,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.0559801310300827,
+        "std": 0.23373669385910034,
+        "sparsity_01": 0.034646276384592056,
+        "sparsity_001": 0.007293534930795431,
+        "exact_zero": 0.0010682486463338137,
+        "negative_ratio": 0.8921164870262146,
+        "top_10_energy": 0.8183982372283936,
+        "top_20_energy": 0.8655101656913757
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.0018844980513677,
+        "rmse": 0.04341080569820952,
+        "relative_error": 0.17663906514644623,
+        "cosine_similarity": 0.9796702861785889,
+        "avg_correlation": 0.9747419059276581,
+        "compressed_sparsity": 0.01676938124001026,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 38.2790412902832,
+      "ppl_increase_pct": 10.949216067468516,
+      "speed_ms": 8.466168772429228,
+      "speedup": 1.0064907137186767,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is to be free from all attachments, to be free from any form of attachment. If the universe were to be fully free, it would be free from all attachments. It would be free from all attachments. It would be free from all attachments.\n"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will be used in more ways than ever. The world is still growing and growing, with new technologies and innovations, and with each new technology it comes with its own unique challenges. In the 21st century, technology will become increasingly integrated into our lives and"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to get a good understanding of how the programming is done. The best way to learn programming is to get a good understanding of how the programming is done.\n\nYou can do this by going to the first page of a program and then selecting the"
+        }
+      ]
+    },
+    {
+      "layer": 1,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.01699524186551571,
+        "std": 0.18442972004413605,
+        "sparsity_01": 0.05384787172079086,
+        "sparsity_001": 0.01043381541967392,
+        "exact_zero": 0.0013044140068814158,
+        "negative_ratio": 0.6851005554199219,
+        "top_10_energy": 0.7083844542503357,
+        "top_20_energy": 0.7892530560493469
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.0014903185656294227,
+        "rmse": 0.038604644353101125,
+        "relative_error": 0.20900879800319672,
+        "cosine_similarity": 0.973309338092804,
+        "avg_correlation": 0.9801501423120499,
+        "compressed_sparsity": 0.015988925471901894,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 35.37425231933594,
+      "ppl_increase_pct": 2.529881405347899,
+      "speed_ms": 9.619615133851767,
+      "speedup": 0.8858067741441071,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is not in question. In fact, there is a very strong connection between what we call life and what we call life itself. Life is a means of life, not a means of life. Life is the way we live our lives. Life is our"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will change the way we interact with the world, so that our interactions with nature will be more responsive to human needs.\n\nWe will see a shift in how we think about the world, and how we think about our environment.\n\nIn the"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to go into programming and try it out.\n\nThe second way to learn programming is to learn to program. If you are interested in programming you can go through the program tutorial, or see the video for the first time.\n\nThe third"
+        }
+      ]
+    },
+    {
+      "layer": 2,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.04048468917608261,
+        "std": 0.17071567475795746,
+        "sparsity_01": 0.054677870124578476,
+        "sparsity_001": 0.007967929355800152,
+        "exact_zero": 0.0005921549745835364,
+        "negative_ratio": 0.8075996041297913,
+        "top_10_energy": 0.6958714723587036,
+        "top_20_energy": 0.7847597599029541
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.0017378547927364707,
+        "rmse": 0.04168758559495225,
+        "relative_error": 0.23945321142673492,
+        "cosine_similarity": 0.964964747428894,
+        "avg_correlation": 0.9634585499763488,
+        "compressed_sparsity": 0.02087557129561901,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 35.56364440917969,
+      "ppl_increase_pct": 3.078821587475124,
+      "speed_ms": 11.736650206148624,
+      "speedup": 0.7260266004827342,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is not what we think of it. It is what we think of it. It is what we think of it. It is what we think of it. It is what we think of it. It is what we think of it.\n\nAnd"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will provide us with a unique and highly capable human being with the capacity to take the place of our ancestors, and the capacity to take the place of our ancestors in our future. Technology will also bring with it the ability to change and adapt our minds and"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to go to a coding school and learn a little bit of programming.\n\nThe next step is to go to a coding school, where you will learn a lot of programming.\n\nThis is where you will learn to build your own Java applications"
+        }
+      ]
+    },
+    {
+      "layer": 3,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.059438176453113556,
+        "std": 0.1367177665233612,
+        "sparsity_01": 0.07631475478410721,
+        "sparsity_001": 0.013980858959257603,
+        "exact_zero": 0.0005340364295989275,
+        "negative_ratio": 0.8853587508201599,
+        "top_10_energy": 0.5999659895896912,
+        "top_20_energy": 0.7196827530860901
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.0019584144465625286,
+        "rmse": 0.04425397661863314,
+        "relative_error": 0.29623880982398987,
+        "cosine_similarity": 0.9609545469284058,
+        "avg_correlation": 0.9454695081710816,
+        "compressed_sparsity": 0.0226097721606493,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 35.847206115722656,
+      "ppl_increase_pct": 3.900706044014061,
+      "speed_ms": 12.15468067675829,
+      "speedup": 0.7010566938643501,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is not the same as the meaning of death, but it is the same as the meaning of life.\n\nThe meaning of life is not the same as the meaning of death, but it is the same as the meaning of life.\n\nIf"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will be able to take advantage of the many, many advantages that people have, such as high-speed Internet access, increased health care coverage, access to transportation and more.\n\nThis is a big change for the future of technology.\n\n\""
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to learn to code. That's why I'm so excited to be a part of the programming community at CodePen.\n\nIf you are interested in learning programming, please check out my tutorials on how to learn programming.\n\nMy background is"
+        }
+      ]
+    },
+    {
+      "layer": 4,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.06014959141612053,
+        "std": 0.1424092799425125,
+        "sparsity_01": 0.05112358555197716,
+        "sparsity_001": 0.007912930101156235,
+        "exact_zero": 5.101562419440597e-05,
+        "negative_ratio": 0.8533657193183899,
+        "top_10_energy": 0.5604438185691833,
+        "top_20_energy": 0.6760278344154358
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.002277368912473321,
+        "rmse": 0.047721786559948916,
+        "relative_error": 0.30843836069107056,
+        "cosine_similarity": 0.9583830833435059,
+        "avg_correlation": 0.9499087589979172,
+        "compressed_sparsity": 0.02257915399968624,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 35.85425567626953,
+      "ppl_increase_pct": 3.921138719178642,
+      "speed_ms": 11.861555743962526,
+      "speedup": 0.7183813349747377,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is not something to be told by a woman's words. It's about the person you love, not the person you hate. This is what you will find in your life and what you will find in the world. You will find the love you will"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will create an estimated $10 trillion in wealth, with the estimated amount reaching $5 trillion by 2040.\n\nTo combat climate change, the United States is planning to build an enormous new nuclear plant at the Oak Ridge National Laboratory, where the latest"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to do it in a classroom setting and learn by yourself. This can be done by attending a class, doing a project, or just attending the course.\n\nLearn to use the web in your programming environment.\n\nIf you're starting a"
+        }
+      ]
+    },
+    {
+      "layer": 5,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.05157314985990524,
+        "std": 0.14999328553676605,
+        "sparsity_01": 0.07226309180259705,
+        "sparsity_001": 0.01061934232711792,
+        "exact_zero": 3.462890526861884e-05,
+        "negative_ratio": 0.8557804822921753,
+        "top_10_energy": 0.6197755932807922,
+        "top_20_energy": 0.7283416390419006
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.0026040757074952126,
+        "rmse": 0.05103014508597063,
+        "relative_error": 0.3197445273399353,
+        "cosine_similarity": 0.9575530886650085,
+        "avg_correlation": 0.955349737405777,
+        "compressed_sparsity": 0.024050815030932426,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 36.05152893066406,
+      "ppl_increase_pct": 4.4929219245147545,
+      "speed_ms": 12.309220340102911,
+      "speedup": 0.6922550750402626,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is the life of the universe.\n\nThe idea of God is that life is a living thing that exists, and that God is the creator of it.\n\nGod is the creator of the universe.\n\nThe idea of God is the life"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will be able to adapt to the needs of modern society. The technology of communication will enable us to connect our lives to each other and to our own planet.\n\nA more ambitious plan for the 21st century is to develop the world's first internet"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to read the documentation.\n\nIf you have any questions or comments about the programming language, please let me know in the comments section."
+        }
+      ]
+    },
+    {
+      "layer": 6,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.0548061728477478,
+        "std": 0.14863011240959167,
+        "sparsity_01": 0.04499099776148796,
+        "sparsity_001": 0.004427487030625343,
+        "exact_zero": 1.290364616579609e-05,
+        "negative_ratio": 0.8441764116287231,
+        "top_10_energy": 0.5788828134536743,
+        "top_20_energy": 0.689321756362915
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.00311142485588789,
+        "rmse": 0.05578014750686744,
+        "relative_error": 0.3493380844593048,
+        "cosine_similarity": 0.953307032585144,
+        "avg_correlation": 0.9406544727087021,
+        "compressed_sparsity": 0.022192833945155144,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 36.15032958984375,
+      "ppl_increase_pct": 4.779288962806229,
+      "speed_ms": 11.905920319259167,
+      "speedup": 0.7157044580956246,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is that it is the only thing that matters to the world and to the world, and that if it were to be the only thing, it would be something to be. It is what is, and what is, what is, what is.\n"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will be deployed to produce a large number of highly intelligent robots.\n\nA large number of robots will be made up of computers.\n\nThe robots will be able to read and write and perform the tasks of human tasks.\n\nThe robots will"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to work with a good programming team.\n\nI'm looking for people who have great programming experience, who can understand the basics of programming and can write nice programs.\n\nI'm looking for people who are able to understand and work on a"
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.06453108787536621,
+        "std": 0.15310122072696686,
+        "sparsity_01": 0.02942599542438984,
+        "sparsity_001": 0.0032192643266171217,
+        "exact_zero": 3.083984483964741e-05,
+        "negative_ratio": 0.8570874333381653,
+        "top_10_energy": 0.5743359923362732,
+        "top_20_energy": 0.6755995750427246
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.0030326005071401596,
+        "rmse": 0.05506905217216072,
+        "relative_error": 0.3294374942779541,
+        "cosine_similarity": 0.9591780304908752,
+        "avg_correlation": 0.9540028268098831,
+        "compressed_sparsity": 0.025278829038143158,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 35.93610382080078,
+      "ppl_increase_pct": 4.158370038621958,
+      "speed_ms": 12.049728352576494,
+      "speedup": 0.7071628505553045,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is what it is, and in doing so, it is the essence of what it is. The meaning of life is what it is, and in doing so, it is the essence of what it is.\n\n\"We must never forget the meaning"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will continue to transform our lives, and the next generation of workers will be able to produce the goods that they need to support the economy, while we continue to be hampered by the high costs of our jobs.\"\n\nHe also said: \"We are"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to understand it as a programming language. You should have to learn programming in order to be able to write programs that can do the job.\n\nYou will need to learn programming in order to write programs that can do the job.\n\nLearning"
+        }
+      ]
+    },
+    {
+      "layer": 8,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.07778658717870712,
+        "std": 0.15993599593639374,
+        "sparsity_01": 0.024105273187160492,
+        "sparsity_001": 0.002620559884235263,
+        "exact_zero": 4.296874976716936e-06,
+        "negative_ratio": 0.8735787868499756,
+        "top_10_energy": 0.5803837776184082,
+        "top_20_energy": 0.6694198846817017
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.0031572661828249693,
+        "rmse": 0.05618955581622771,
+        "relative_error": 0.31468552350997925,
+        "cosine_similarity": 0.9606855511665344,
+        "avg_correlation": 0.9600393748283387,
+        "compressed_sparsity": 0.021170033141970634,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 36.26690673828125,
+      "ppl_increase_pct": 5.1171799547053585,
+      "speed_ms": 12.113876082003117,
+      "speedup": 0.7034181456490546,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is not a simple and complex thing. The idea of a life is one of the fundamental elements of the human experience. This is an important point to make.\n\nHow does life come to be?\n\nThe concept of life has been very difficult"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will bring a new level of mobility to the world. It will bring a new level of mobility to the world. It will bring a new level of mobility to the world. It will bring a new level of mobility to the world. It will bring a"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to become a programmer. I don't know how to do that. I've always been a programmer. I've always been a programmer.\n\nIn the last few years, I've been more involved with programming. I've been involved with programming"
+        }
+      ]
+    },
+    {
+      "layer": 9,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.08390016108751297,
+        "std": 0.17194023728370667,
+        "sparsity_01": 0.02272156812250614,
+        "sparsity_001": 0.002844511764124036,
+        "exact_zero": 5.322265496943146e-05,
+        "negative_ratio": 0.8882827162742615,
+        "top_10_energy": 0.6044486165046692,
+        "top_20_energy": 0.6818438172340393
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.0034346692264080048,
+        "rmse": 0.05860605110744116,
+        "relative_error": 0.30437982082366943,
+        "cosine_similarity": 0.9613545536994934,
+        "avg_correlation": 0.9504813426733016,
+        "compressed_sparsity": 0.024194790050387383,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 36.36045455932617,
+      "ppl_increase_pct": 5.388321996405043,
+      "speed_ms": 12.0233871974051,
+      "speedup": 0.7087121216610328,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is the end of the world, and the meaning of the world is the beginning of the world. In this way, the world is the end of the world.\n\nThe meaning of the world is the beginning of the world, and the meaning of"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will be developed to increase the number of cells in the body, and the number of cells in the brain will be increased.\n\nAs the research progresses, more cells will be added to the body, and more cells will be added to the brain."
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to use it.\n\nLearning Programming\n\nLearning programming is a process of building a series of new concepts and techniques. You can learn a series of new concepts and techniques by applying new concepts and techniques to existing concepts and techniques. It is a"
+        }
+      ]
+    },
+    {
+      "layer": 10,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.08248307555913925,
+        "std": 0.20305901765823364,
+        "sparsity_01": 0.020202167332172394,
+        "sparsity_001": 0.003399947891011834,
+        "exact_zero": 0.000205598960747011,
+        "negative_ratio": 0.8947470784187317,
+        "top_10_energy": 0.6741036176681519,
+        "top_20_energy": 0.7335167527198792
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.004105475265532732,
+        "rmse": 0.06407398275066668,
+        "relative_error": 0.28982654213905334,
+        "cosine_similarity": 0.9668446779251099,
+        "avg_correlation": 0.9640796798467636,
+        "compressed_sparsity": 0.020877525210380554,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 36.54164505004883,
+      "ppl_increase_pct": 5.913490397361355,
+      "speed_ms": 12.105198577046394,
+      "speedup": 0.7039223847498565,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is not a mystery. It is not a mystery that we must understand. It is a mystery that we must be aware of. And this is the beauty of the world.\n\n\"The beauty of the world is the beauty of the people. The"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will become increasingly important, and the development of technology in the field of technology will grow as a result. A new technology is now possible, and it is not just the technology, but the technology itself that is the most important, because it is the ability"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to learn how to do something. If you know how to do something, you can learn how to make something. If you don't know how to make something, you don't learn to make something. And it's just as important as learning to"
+        }
+      ]
+    },
+    {
+      "layer": 11,
+      "activation_stats": {
+        "num_samples": 50000,
+        "dim": 3072,
+        "mean": -0.059736791998147964,
+        "std": 0.2869851887226105,
+        "sparsity_01": 0.02077188715338707,
+        "sparsity_001": 0.004208815284073353,
+        "exact_zero": 0.0005263736820779741,
+        "negative_ratio": 0.8686630725860596,
+        "top_10_energy": 0.8111671209335327,
+        "top_20_energy": 0.8445411324501038
+      },
+      "compression_ratio": 0.1,
+      "compressed_dim": 307,
+      "reconstruction": {
+        "mse": 0.004282411653548479,
+        "rmse": 0.06544013793955877,
+        "relative_error": 0.2231416404247284,
+        "cosine_similarity": 0.9733126759529114,
+        "avg_correlation": 0.9654080611467362,
+        "compressed_sparsity": 0.022473616525530815,
+        "compression_dim": 307
+      },
+      "param_change_pct": 4.55369394334006,
+      "ppl": 37.550445556640625,
+      "ppl_increase_pct": 8.837430538026169,
+      "speed_ms": 12.121256906539202,
+      "speedup": 0.7029898232441617,
+      "generations": [
+        {
+          "prompt": "The meaning of life is",
+          "generated": "The meaning of life is not something that is fixed in the mind. It is something that is fixed in the body. And so it is impossible for me to be conscious of it. I have no idea how I can get rid of it. I can't. I can"
+        },
+        {
+          "prompt": "In the year 2050, technology will",
+          "generated": "In the year 2050, technology will be the main means of achieving such goals.\n\nThe development of mobile technologies will accelerate the growth of the economy and create new jobs, while improving the quality of life for people who need help, and making it easier to work.\n\nThe"
+        },
+        {
+          "prompt": "The best way to learn programming is",
+          "generated": "The best way to learn programming is to learn to use the tools that are available for you.\n\nLearning to use tools is about learning how to use them. I'm talking about learning how to use programming in a way that is easy to understand and accessible to people who are not"
+        }
+      ]
+    }
+  ]
+}

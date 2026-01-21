@@ -1,0 +1,101 @@
+# CS-FFN Default Configuration
+# ==============================
+
+# Model Configuration
+model:
+  name: "vit_base_patch16_224"  # Base ViT model from timm
+  pretrained: true
+  num_classes: 1000
+
+# CS-FFN Configuration
+cs_ffn:
+  compression_ratio: 0.3  # m/d_ff ratio
+  measurement_type: "learned"  # gaussian, binary, learned, structured
+  recovery_type: "learned"  # learned, linear, mlp, lista, ista, fista, omp
+  activation: "gelu"
+  dropout: 0.0
+
+  # Decoder settings (for learned recovery)
+  decoder_hidden_dims: null  # null = auto, or list like [1024, 2048]
+
+  # ISTA settings (for algorithmic recovery)
+  num_ista_iterations: 10
+  ista_lambda: 0.1
+
+  # Layer selection
+  replace_layers: null  # null = all layers, or list like [6, 7, 8, 9, 10, 11]
+
+# Training Configuration
+training:
+  epochs: 30
+  batch_size: 256
+  num_workers: 8
+
+  # Learning rate
+  base_lr: 1.0e-4
+  cs_lr_multiplier: 10.0  # Higher LR for CS parameters
+  min_lr: 1.0e-6
+
+  # Learning rate schedule
+  lr_scheduler: "cosine"  # cosine, step, plateau
+  warmup_epochs: 5
+
+  # Regularization
+  weight_decay: 0.01
+  label_smoothing: 0.1
+  mixup_alpha: 0.8
+  cutmix_alpha: 1.0
+
+  # Freezing
+  freeze_non_cs: false  # Freeze non-CS parameters
+  freeze_epochs: 0  # Freeze CS parameters for first N epochs
+
+  # Gradient clipping
+  clip_grad_norm: 1.0
+
+# Data Configuration
+data:
+  dataset: "imagenet"  # imagenet, cifar100
+  data_dir: "/path/to/imagenet"
+
+  # Image preprocessing
+  image_size: 224
+  crop_pct: 0.875
+
+  # Augmentation
+  auto_augment: "rand-m9-mstd0.5-inc1"
+  random_erase_prob: 0.25
+
+  # Normalization (ImageNet)
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+# Evaluation Configuration
+evaluation:
+  eval_freq: 1  # Evaluate every N epochs
+  save_freq: 5  # Save checkpoint every N epochs
+
+  # Metrics to compute
+  metrics:
+    - top1_accuracy
+    - top5_accuracy
+    - reconstruction_error
+    - sparsity
+
+# Logging Configuration
+logging:
+  use_wandb: true
+  project_name: "cs-ffn"
+  run_name: null  # null = auto-generate
+  log_freq: 100  # Log every N iterations
+
+  # Checkpointing
+  checkpoint_dir: "./checkpoints"
+  save_best: true
+
+# Hardware Configuration
+hardware:
+  device: "cuda"
+  seed: 42
+  deterministic: false
+  amp: true  # Automatic mixed precision
